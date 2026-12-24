@@ -8,7 +8,7 @@ const wide=()=>innerWidth>=820||(innerWidth>innerHeight&&innerWidth>=640);
 // ---------- how much of the screen the planet can use
 let cardH=0;
 function view(mode){const w=innerWidth,h=innerHeight;if(wide()){const x=Math.max(360,w*.40);return{x,y:h*.02,w:w-x-w*.01,h:h*.94}}
- const short=h<=640,top=(cardH?62:short?116:156),bot=cardH?cardH+(short?84:104):short?92:128;return{x:0,y:top,w,h:Math.max(150,h-top-bot)}}
+ const short=h<=640,top=(cardH?62:short?116:Math.round(136+Math.min(w*.082,54))),bot=cardH?cardH+(short?84:104):short?92:128;return{x:0,y:top,w,h:Math.max(150,h-top-bot)}}
 const hits=[];for(const k in STOPS)for(const t of STOPS[k].tap)hits.push({ob:STOPS[k].ob,p:t.slice(0,3),r:t[3],go:k,node:k==='boat'?'BOAT':undefined});for(const e of EXTRAS)hits.push({...e,x:e});
 let planet=null;try{planet=makePlanet(globe,{view,hits})}catch(e){console.warn(e)}
 // ---------- cards
