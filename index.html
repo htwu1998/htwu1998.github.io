@@ -1,1 +1,36 @@
-# Hello World
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nick Wu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Nick Wu, data science manager in Los Angeles. Come in, say hi to the cats.">
+<meta name="theme-color" content="#a9c096">
+<link rel="icon" href="art/icon.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header><h1>Nick Wu</h1><p>Data science manager in Los Angeles</p></header>
+<button id="time" type="button"></button>
+<main id="room" class="day"></main>
+<section id="say" aria-label="Nick says">
+  <div id="who">Nick</div>
+  <p id="line" aria-live="polite">Hi, I'm Nick. Come on in, the cats were here first. Tap anything that looks interesting.</p>
+  <div id="links"></div>
+  <nav aria-label="Ask Nick">
+    <button type="button" data-say="work">Work</button>
+    <button type="button" data-say="build">Projects</button>
+    <button type="button" data-say="cats">Cats</button>
+    <button type="button" data-say="contact">Say hi</button>
+  </nav>
+</section>
+<dialog id="album" aria-label="Photo"><div id="print"></div><div class="row"><button type="button" data-go="-1">Back</button><button type="button" data-go="1">Next</button><button type="button" data-go="0">Close</button></div></dialog>
+<noscript><style>#say{bottom:auto;top:110px}nav,#time{display:none}</style><p style="position:fixed;top:320px;left:20px"><a href="https://github.com/htwu1998">GitHub</a>, <a href="https://www.linkedin.com/in/htwu98">LinkedIn</a>, <a href="https://htwu1998.github.io/big-bight/">Big Bight</a></p></noscript>
+<script src="js/lib.js"></script>
+<script src="js/people.js"></script>
+<script src="js/cats.js"></script>
+<script src="js/room.js"></script>
+<script src="js/words.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
