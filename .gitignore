@@ -1,0 +1,5 @@
+build/node_modules/
+build/mesh
+build/*.bin
+build/objects.json
+build/package*.json
